@@ -1,95 +1,102 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#070b18">
-  <meta name="description" content="Interactive archive of five space instruments and missions.">
-  <title>Forgotten on the Moon | Lunar Archive</title>
-  <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lost on Worlds: Moon &amp; Mars — Lunar Archive</title>
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#" data-home>LUNAR <span>ARCHIVE</span></a>
-    <div class="header-tag">NASA Space Apps Challenge : SSU PCTE BTNAU</div>
+    <a href="#" class="brand">LOST ON <span>WORLDS</span></a>
+    <div class="header-actions">
+      <span class="header-tag">NASA Space Apps Challenge : SSU PCTE BTNA</span>
+      <button id="lang-toggle" class="lang-btn" type="button" aria-label="Switch language">UA</button>
+    </div>
   </header>
 
   <main>
     <section class="hero">
-      <p class="eyebrow">A story left on the Moon</p>
-      <h1>Forgotten <span>Across the Solar System</span></h1>
-      <p class="intro">Five instruments and spacecraft missions. Explore their history and discover why they were needed.</p>
+      <p class="eyebrow" data-i18n="eyebrow">A story left on the Moon &amp; Mars</p>
+      <h1 data-i18n="title">Lost on Worlds: <span>Moon &amp; Mars</span></h1>
+      <p class="intro" data-i18n="intro">Five instruments and spacecraft missions. Explore their history and discover why they were needed.</p>
     </section>
 
-    <section class="solar-stage" aria-label="Interactive Solar System and Devices Map">
-     <div class="solar-system" aria-hidden="true">
-  <div class="sun"></div>
-  <div class="orbit orbit-1"><div class="planet-track"><span class="planet mercury"></span></div></div>
-  <div class="orbit orbit-2"><div class="planet-track"><span class="planet venus"></span></div></div>
-  <div class="orbit orbit-3"><div class="planet-track"><span class="planet earth"></span></div></div>
-  <div class="orbit orbit-4"><div class="planet-track"><span class="planet mars"></span></div></div>
-  <div class="orbit orbit-5"><div class="planet-track"><span class="planet jupiter"></span></div></div>
-  <div class="orbit orbit-6"><div class="planet-track"><span class="planet saturn"></span></div></div>
-  <div class="orbit orbit-7"><div class="planet-track"><span class="planet uranus"></span></div></div>
-  <div class="orbit orbit-8"><div class="planet-track"><span class="planet neptune"></span></div></div>
-</div>
-      <div class="moon" aria-hidden="true"></div>
-      <div class="moon-caption">THE MOON</div>
-
-      <button class="device-card device-1" data-device="0">
-        <span class="device-number">DEVICE 01</span><strong>LRO</strong>
-        <small>Learn more ↗</small>
-      </button>
-      <button class="device-card device-2" data-device="1">
-        <span class="device-number">DEVICE 02</span><strong>Clementine</strong>
-        <small>Learn more ↗</small>
-      </button>
-      <button class="device-card device-3" data-device="2">
-        <span class="device-number">DEVICE 03</span><strong>HelioSwarm</strong>
-        <small>Learn more ↗</small>
-      </button>
-      <button class="device-card device-4" data-device="3">
-        <span class="device-number">DEVICE 04</span><strong>MOMS</strong>
-        <small>Learn more ↗</small>
-      </button>
-      <button class="device-card device-5" data-device="4">
-        <span class="device-number">DEVICE 05</span><strong>Opportunity</strong>
-        <small>Learn more ↗</small>
-      </button>
-      <p class="stage-hint">INTERACTIVE MAP · SELECT A DEVICE</p>
-    </section>
-
-    <section class="detail-panel" id="detail" aria-live="polite" hidden>
-      <div class="detail-toolbar">
-        <button class="back-button" id="back-button">← Back to home</button>
-        <span class="eyebrow" id="detail-index">DEVICE 01 / 05</span>
+    <section id="map-section" class="solar-stage" aria-label="Interactive Solar System Map">
+      <div class="solar-system" aria-hidden="true">
+        <div class="sun"></div>
+        <div class="orbit orbit-1"><div class="planet-track"><span class="planet mercury"></span></div></div>
+        <div class="orbit orbit-2"><div class="planet-track"><span class="planet venus"></span></div></div>
+        <div class="orbit orbit-3"><div class="planet-track"><span class="planet earth"></span></div></div>
+        <div class="orbit orbit-4"><div class="planet-track"><span class="planet mars"></span></div></div>
+        <div class="orbit orbit-5"><div class="planet-track"><span class="planet jupiter"></span></div></div>
+        <div class="orbit orbit-6"><div class="planet-track"><span class="planet saturn"></span></div></div>
+        <div class="orbit orbit-7"><div class="planet-track"><span class="planet uranus"></span></div></div>
+        <div class="orbit orbit-8"><div class="planet-track"><span class="planet neptune"></span></div></div>
       </div>
+
+      <button class="device-card device-1" type="button" data-device="0">
+        <span class="device-number">DEVICE 01</span>
+        <strong>LRO</strong>
+        <small>Learn more ↗</small>
+      </button>
+
+      <button class="device-card device-2" type="button" data-device="1">
+        <span class="device-number">DEVICE 02</span>
+        <strong>Clementine</strong>
+        <small>Learn more ↗</small>
+      </button>
+
+      <button class="device-card device-3" type="button" data-device="2">
+        <span class="device-number">DEVICE 03</span>
+        <strong>HelioSwarm</strong>
+        <small>Learn more ↗</small>
+      </button>
+
+      <button class="device-card device-4" type="button" data-device="3">
+        <span class="device-number">DEVICE 04</span>
+        <strong>MOMS</strong>
+        <small>Learn more ↗</small>
+      </button>
+
+      <button class="device-card device-5" type="button" data-device="4">
+        <span class="device-number">DEVICE 05</span>
+        <strong>Opportunity</strong>
+        <small>Learn more ↗</small>
+      </button>
+
+      <p class="stage-hint" data-i18n="hint">INTERACTIVE MAP · SELECT A DEVICE</p>
+    </section>
+
+    <section id="detail-panel" class="detail-panel" hidden>
+      <div class="detail-toolbar">
+        <button id="back-button" class="back-button" type="button" data-i18n="back">← Back to home</button>
+        <span id="device-counter" class="header-tag">DEVICE 01 / 05</span>
+      </div>
+
       <div class="detail-layout">
-        <div class="photo-frame" id="photo-frame">
-          <img id="device-image" alt="" hidden>
-          <div class="photo-placeholder" id="photo-placeholder">
-            <span class="placeholder-symbol">◈</span>
-            <strong>Photo placeholder</strong>
-            <small>Device photo will be added later</small>
+        <div class="photo-frame">
+          <img id="device-image" src="" alt="" hidden />
+          <div id="photo-placeholder" class="photo-placeholder">
+            <span class="placeholder-symbol">🛰️</span>
+            <p id="placeholder-text" data-i18n="noPhoto">Archival mission visualization</p>
           </div>
         </div>
-        <article class="device-copy">
-          <p class="eyebrow">LUNAR OBJECT DATABASE</p>
-          <h2 id="detail-title">Device Name</h2>
-          <p id="detail-description" style="white-space: pre-line;"></p>
-          <div class="facts-grid">
-            <div class="fact"><small>Launch / Year</small><strong id="detail-year">TBA</strong></div>
-            <div class="fact"><small>Mission</small><strong id="detail-mission">TBA</strong></div>
-            <div class="fact"><small>Purpose</small><strong id="detail-purpose">TBA</strong></div>
-            <div class="fact"><small>Status</small><strong id="detail-status">TBA</strong></div>
-          </div>
-          <p class="source-line" id="detail-source"></p>
-        </article>
+
+        <div class="device-copy">
+          <p id="device-category" class="eyebrow">SPACECRAFT DATABASE</p>
+          <h2 id="device-title">Device Title</h2>
+          <div id="device-description"></div>
+          <div id="device-facts" class="facts-grid"></div>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer>SSU PCTE BTNAU : NASA Space Apps Challenge : Created with Gemini</footer>
+  <footer>
+    <p data-i18n="footer">SSU PCTE BTNA : NASA Space Apps Challenge : Lost on Worlds</p>
+  </footer>
+
   <script src="js/devices.js"></script>
   <script src="js/main.js"></script>
 </body>
