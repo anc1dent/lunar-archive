@@ -174,41 +174,4 @@ const DEVICES_DATA = [
       category: "MARS SURFACE ROVER",
       title: "Opportunity rover (MER-B)",
       description: [
-        "Opportunity (officially Mars Exploration Rover - B) is a NASA robotic wheeled vehicle sent to study the geological history of Mars and search for evidence of the presence of water in the planet's past.",
-        "Landing date: January 25, 2004. Location: Meridian Plateau, Endeavour crater (Mars, Meridiani Planum). Current Status: Inactive (mission officially completed on February 13, 2019). Total mileage: 45.16 kilometers (absolute record among extraterrestrial wheeled vehicles).",
-        "Purpose of the mission and engineering characteristics: Opportunity's main task was to find out whether there was liquid water on Mars and conditions suitable for maintaining microbiological life. The device was designed with a guaranteed service life of 90 Martian days (sols). The mass of the rover was 185 kg, and the main power source was the solar panels.",
-        "To analyze the surface, Opportunity was equipped with a set of tools: Pancam (Panoramic Camera) — a high-resolution panoramic stereo camera for landscape mapping; Mössbauer Spectrometer — a spectrometer for determining iron-containing minerals in rocks; Microscopic Imager — a microscope for studying Martian soil at the microlevel; RAT (Rock Abrasion Tool) — a tool for removing the top worn layer from rocks before spectral analysis.",
-        "Key scientific discoveries: Detection of hematite spheroids ('blueberries') — almost immediately after landing in Eagle crater, the rover discovered millions of small mineral formations containing hematite, confirming they could only form in an aquatic environment.",
-        "Confirmation of ancient reservoirs & clay minerals: Opportunity found a high concentration of sulfur salts on Meridiani Planum, proving the past existence of a salty lake or shallow sea. Later in Endeavour Crater, it detected clay minerals (phyllosilicates) formed in water with a neutral pH, proving ancient water on Mars was drinkable and suitable for potential life.",
-        "Engineering Challenges and Survival on Mars: The main threat was Martian dust settling on solar panels, though Martian 'dust devils' periodically blew dust off and restored power. To survive harsh winters, NASA engineers used 'active parking', tilting the rover on northern slopes toward the sun.",
-        "Completion of the mission: In June 2018, a global dust storm engulfed Mars, blocking sunlight from reaching the rover's batteries. Opportunity entered power-saving mode, but prolonged cold caused its internal heaters and electronics to fail. After more than 800 recovery attempts, NASA officially ended the mission in February 2019."
-      ],
-      facts: [
-        { label: "Landing Date", value: "January 25, 2004" },
-        { label: "Mission", value: "Mars Exploration Rover - B" },
-        { label: "Purpose", value: "Geological history of Mars & search for water" },
-        { label: "Status", value: "Inactive (Feb 13, 2019)" }
-      ]
-    },
-    ua: {
-      category: "МАРСОХІД НА ПОВЕРХНІ МАРСА",
-      title: "Марсохід Opportunity (MER-B)",
-      description: [
-        "Opportunity (офіційно Mars Exploration Rover - B) — роботизований колісний апарат NASA, відправлений для вивчення геологічної історії Марса та пошуку доказів присутності води в минулому планети.",
-        "Дата посадки: 25 січня 2004 року. Місце: Рівнина Меридіана, кратер Індевор (Meridiani Planum). Поточний статус: неактивний (місію офіційно завершено 13 лютого 2019 року). Загальний пробіг: 45,16 кілометра (абсолютний рекорд серед позаземних колісних апаратів).",
-        "Мета місії та інженерні характеристики: головним завданням Opportunity було з'ясувати, чи існувала на Марсі рідка вода та умови для підтримки мікробіологічного життя. Гарантований термін служби становив 90 марсіанських діб (солів), маса — 185 кг, основне джерело живлення — сонячні панелі.",
-        "Інструменти на борту: Pancam — панорамна стереокамера високої роздільної здатності; мессбауерівський спектрометр для визначення залізовмісних мінералів; мікроскопічний візуалізатор для вивчення структури ґрунту на мікрорівні; RAT (Rock Abrasion Tool) — інструмент для зняття верхнього шару породи перед спектральним аналізом.",
-        "Ключові наукові відкриття: виявлення гематитових сферул («чорниць») — одразу після посадки марсохід знайшов мільйони дрібних мінеральних кульок із гематитом, які могли сформуватися лише у водному середовищі.",
-        "Підтвердження давніх водойм та глинистих мінералів: на Рівнині Меридіана Opportunity виявив високу концентрацію сірчаних солей — доказ існування давнього озера або мілкого моря. Пізніше у кратері Індевор він знайшов глинисті мінерали (філосилікати), що утворюються у воді з нейтральним pH, придатною для життя.",
-        "Інженерні виклики та виживання на Марсі: головною загрозою був пил на сонячних батареях, проте марсіанські пилові вихори періодично здували його, відновлюючи живлення. Для зимівлі інженери NASA застосовували «активне паркування» на північних схилах пагорбів під оптимальним кутом до сонця.",
-        "Завершення місії: у червні 2018 року Марс охопила глобальна пилова буря, яка повністю перекрила сонячне світло. Opportunity перейшов у режим енергозбереження, але через тривалий холод бортова електроніка вийшла з ладу. Після понад 800 спроб відновити зв'язок NASA оголосило про завершення місії у лютому 2019 року."
-      ],
-      facts: [
-        { label: "Дата посадки", value: "25 січня 2004" },
-        { label: "Місія", value: "Mars Exploration Rover - B" },
-        { label: "Призначення", value: "Геологічна історія Марса та пошук води" },
-        { label: "Статус", value: "Неактивний (13 лютого 2019)" }
-      ]
-    }
-  }
-];
+        "Opportunity (officially Mars Exploration Rover - B) is a NASA robotic wheeled vehicle
